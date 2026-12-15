@@ -1,161 +1,161 @@
 {
-  "last_full_run": "2026-11-24T01:01:40+00:00",
+  "last_full_run": "2026-12-15T01:03:36+00:00",
   "schema_version": 2,
   "provider": "Europe PMC REST API",
   "disclaimer": "Automatically surfaced publication metadata; no direct transport or functional claim is established by a match.",
   "per_target": {
     "LETM2": {
-      "last_checked": "2026-12-08",
+      "last_checked": "2026-12-15",
       "hit_count": 15,
       "items_indexed": 8
     },
     "SLC25A43": {
-      "last_checked": "2026-12-08",
+      "last_checked": "2026-12-15",
       "hit_count": 19,
       "items_indexed": 8
     },
     "SLC35F1": {
-      "last_checked": "2026-12-01",
+      "last_checked": "2026-12-15",
       "hit_count": 20,
       "items_indexed": 8
     },
     "SLC35F4": {
-      "last_checked": "2026-12-01",
+      "last_checked": "2026-12-15",
       "hit_count": 11,
       "items_indexed": 8
     },
     "SLC35F5": {
-      "last_checked": "2026-12-01",
+      "last_checked": "2026-12-15",
       "hit_count": 9,
       "items_indexed": 8
     },
     "TMEM143": {
-      "last_checked": "2026-11-24",
+      "last_checked": "2026-12-15",
       "hit_count": 1,
       "items_indexed": 1
     },
     "SFXN2": {
-      "last_checked": "2026-12-08",
+      "last_checked": "2026-12-15",
       "hit_count": 25,
       "items_indexed": 8
     },
     "SFXN4": {
-      "last_checked": "2026-12-08",
+      "last_checked": "2026-12-15",
       "hit_count": 29,
       "items_indexed": 8
     },
     "SFXN5": {
-      "last_checked": "2026-12-08",
+      "last_checked": "2026-12-15",
       "hit_count": 19,
       "items_indexed": 8
     },
     "SLC22A18": {
-      "last_checked": "2026-12-01",
+      "last_checked": "2026-12-15",
       "hit_count": 74,
       "items_indexed": 8
     },
     "SLC25A53": {
-      "last_checked": "2026-12-01",
+      "last_checked": "2026-12-15",
       "hit_count": 2,
       "items_indexed": 2
     },
     "SLC35A4": {
-      "last_checked": "2026-12-08",
+      "last_checked": "2026-12-15",
       "hit_count": 18,
       "items_indexed": 8
     },
     "SLC35A5": {
-      "last_checked": "2026-12-08",
+      "last_checked": "2026-12-15",
       "hit_count": 4,
       "items_indexed": 4
     },
     "SLC35E1": {
-      "last_checked": "2026-12-01",
+      "last_checked": "2026-12-15",
       "hit_count": 11,
       "items_indexed": 8
     },
     "SLC35E2B": {
-      "last_checked": "2026-12-01",
-      "hit_count": 2,
-      "items_indexed": 2
+      "last_checked": "2026-12-15",
+      "hit_count": 3,
+      "items_indexed": 3
     },
     "SLC35E3": {
-      "last_checked": "2026-12-08",
+      "last_checked": "2026-12-15",
       "hit_count": 6,
       "items_indexed": 6
     },
     "SLC35E4": {
-      "last_checked": "2026-12-01",
+      "last_checked": "2026-12-15",
       "hit_count": 6,
       "items_indexed": 6
     },
     "SLC35G4": {
-      "last_checked": "2026-12-08",
+      "last_checked": "2026-12-15",
       "hit_count": 2,
       "items_indexed": 2
     },
     "SLC35G5": {
-      "last_checked": "2026-12-01",
+      "last_checked": "2026-12-15",
       "hit_count": 3,
       "items_indexed": 3
     },
     "SLC35G6": {
-      "last_checked": "2026-12-08",
+      "last_checked": "2026-12-15",
       "hit_count": 2,
       "items_indexed": 2
     },
     "SLC37A3": {
-      "last_checked": "2026-12-01",
+      "last_checked": "2026-12-15",
       "hit_count": 21,
       "items_indexed": 8
     },
     "SLC38A10": {
-      "last_checked": "2026-12-08",
+      "last_checked": "2026-12-15",
       "hit_count": 31,
       "items_indexed": 8
     },
     "SLC66A2": {
-      "last_checked": "2026-12-01",
+      "last_checked": "2026-12-15",
       "hit_count": 0,
       "items_indexed": 0
     },
     "SLC66A3": {
-      "last_checked": "2026-12-01",
+      "last_checked": "2026-12-15",
       "hit_count": 0,
       "items_indexed": 0
     },
     "SLC10A4": {
-      "last_checked": "2026-11-24",
+      "last_checked": "2026-12-15",
       "hit_count": 29,
       "items_indexed": 8
     },
     "SLC16A14": {
-      "last_checked": "2026-11-24",
+      "last_checked": "2026-12-15",
       "hit_count": 16,
       "items_indexed": 8
     },
     "SLC38A11": {
-      "last_checked": "2026-12-08",
+      "last_checked": "2026-12-15",
       "hit_count": 13,
       "items_indexed": 8
     },
     "TMEM63C": {
-      "last_checked": "2026-12-08",
+      "last_checked": "2026-12-15",
       "hit_count": 17,
       "items_indexed": 8
     },
     "TMEM87B": {
-      "last_checked": "2026-12-08",
+      "last_checked": "2026-12-15",
       "hit_count": 17,
       "items_indexed": 8
     },
     "SLC35F6": {
-      "last_checked": "2026-11-24",
+      "last_checked": "2026-12-15",
       "hit_count": 11,
       "items_indexed": 8
     },
     "SLC35G2": {
-      "last_checked": "2026-12-08",
+      "last_checked": "2026-12-15",
       "hit_count": 7,
       "items_indexed": 7
     }
@@ -1449,6 +1449,19 @@
       "first_seen": "2026-11-15"
     },
     {
+      "key": "MED:43160921",
+      "gene": "SLC35E2B",
+      "title": "Germline cancer predisposition variants and pharmacogenomic landscape of hepatocellular carcinoma in Egyptian patients.",
+      "year": "2026",
+      "date": "2026-09-01",
+      "journal": "J Genet Eng Biotechnol",
+      "source": "MED",
+      "pmid": "43160921",
+      "doi": "10.1016/j.jgeb.2026.100857",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43160921/",
+      "first_seen": "2026-12-15"
+    },
+    {
       "key": "MED:33711669",
       "gene": "SLC35E2B",
       "title": "Variants in FLRT3 and SLC35E2B identified using exome sequencing in seven high myopia families from Central Europe.",
@@ -2593,71 +2606,6 @@
       "first_seen": "2026-11-15"
     }
   ],
-  "sync_failures": [
-    {
-      "gene": "SLC35F1",
-      "error": "The read operation timed out"
-    },
-    {
-      "gene": "SLC35F4",
-      "error": "HTTP Error 503: Service Temporarily Unavailable"
-    },
-    {
-      "gene": "SLC35F5",
-      "error": "HTTP Error 503: Service Temporarily Unavailable"
-    },
-    {
-      "gene": "TMEM143",
-      "error": "HTTP Error 503: Service Temporarily Unavailable"
-    },
-    {
-      "gene": "SLC22A18",
-      "error": "The read operation timed out"
-    },
-    {
-      "gene": "SLC25A53",
-      "error": "The read operation timed out"
-    },
-    {
-      "gene": "SLC35E1",
-      "error": "The read operation timed out"
-    },
-    {
-      "gene": "SLC35E2B",
-      "error": "The read operation timed out"
-    },
-    {
-      "gene": "SLC35E4",
-      "error": "The read operation timed out"
-    },
-    {
-      "gene": "SLC35G5",
-      "error": "The read operation timed out"
-    },
-    {
-      "gene": "SLC37A3",
-      "error": "The read operation timed out"
-    },
-    {
-      "gene": "SLC66A2",
-      "error": "The read operation timed out"
-    },
-    {
-      "gene": "SLC66A3",
-      "error": "The read operation timed out"
-    },
-    {
-      "gene": "SLC10A4",
-      "error": "The read operation timed out"
-    },
-    {
-      "gene": "SLC16A14",
-      "error": "The read operation timed out"
-    },
-    {
-      "gene": "SLC35F6",
-      "error": "The read operation timed out"
-    }
-  ],
-  "last_attempted_run": "2026-12-08T03:02:24+00:00"
+  "sync_failures": [],
+  "last_attempted_run": "2026-12-15T01:03:36+00:00"
 }
