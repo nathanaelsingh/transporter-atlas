@@ -31,6 +31,18 @@ A GitHub account and repository are necessary before a public persistent URL can
 - The updater never changes a target's `status`, `priority`, or `review_status`. Only a researcher should update `data/targets.json` after reading primary literature.
 - Browser-side article flags (`Relevant`, `Not about target`, `Review later`) and evidence assessments are private local notes. Use Export to retain them.
 
+### Reading a refresh result
+
+The updater tries each search up to three times, with a 22-second socket timeout per request. For timeouts, interrupted connections and HTTP 408, 429, 500, 502, 503 or 504, it waits 2 seconds and then 4 seconds before retrying. A longer `Retry-After` can extend a wait to 30 seconds. If Europe PMC requests a longer pause, the lookup stops. Other errors are recorded immediately.
+
+| Outcome | Exit code | What happens |
+| --- | --- | --- |
+| Complete | 0 | All targets responded, including valid searches with zero hits. The workflow saves the snapshot and publishes the site. |
+| Partial | 3 | Successful targets advance. Failed targets retain their papers and last check dates. The workflow saves the partial snapshot and offline build, then fails before Pages deployment. |
+| All lookups failed | 1 | The previous snapshot stays intact. The workflow stops before saving or publishing. |
+
+The Actions summary lists coverage and failed symbols. See the log for each error and retry. Only a complete run advances `last_full_run`. A partial run updates `last_attempted_run` and `sync_failures`. The next scheduled or manual run checks every registered target again. The public site stays at its previous deployment until a complete run succeeds.
+
 ## Edit or expand the site
 
 - `data/targets.json`: add, remove, or revise target hypotheses, compartments, priority and sources.

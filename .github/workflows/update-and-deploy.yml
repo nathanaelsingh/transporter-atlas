@@ -34,20 +34,35 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+      - name: Test retries and snapshot recovery offline
+        run: python -m unittest discover -s tests -b -p test_update_literature.py
       - name: Refresh public article metadata
-        run: python scripts/update_literature.py
+        id: literature
+        run: |
+          status=0
+          python -u scripts/update_literature.py || status=$?
+          # Only a complete or explicitly saved partial snapshot is safe to build.
+          case "$status" in
+            0) echo "coverage=complete" >> "$GITHUB_OUTPUT" ;;
+            3) echo "coverage=partial" >> "$GITHUB_OUTPUT" ;;
+            *) exit "$status" ;;
+          esac
       - name: Build offline-capable standalone site
         run: python scripts/build_site.py
       - name: Persist literature snapshot and built site
-        # The same workflow directly deploys the site after this commit.
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data/literature.json docs/index.html
           if ! git diff --cached --quiet; then
-            git commit -m "chore: refresh literature watch metadata"
+            git commit -m "chore: ${{ steps.literature.outputs.coverage }} literature refresh"
             git push
           fi
+      - name: Require full literature coverage before publishing
+        if: steps.literature.outputs.coverage != 'complete'
+        run: |
+          echo "::error::Partial snapshot saved. See the run summary for failed targets. Pages deployment skipped."
+          exit 1
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
